@@ -19,6 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "ControleOs"
+rootProject.name = "controleOs"
 include(":app")
- 
